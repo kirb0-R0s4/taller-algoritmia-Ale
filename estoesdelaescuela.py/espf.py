@@ -1,0 +1,1 @@
+espf=input("write the word that you're gonna translate ")
